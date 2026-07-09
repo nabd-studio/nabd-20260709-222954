@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AR تجربة المنتجات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">AR تجربة</div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">الرئيسية</a></li>
+        <li><a href="#">المنتجات</a></li>
+        <li><a href="#">كيف يعمل</a></li>
+        <li><a href="#">اتصل بنا</a></li>
+      </ul>
+      <button class="btn-primary">ابدأ التجربة</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>جرب المنتج في منزلك <span>قبل الشراء</span></h1>
+        <p>استخدم تقنية الواقع المعزز لرؤية الأثاث والملابس في مساحتك الحقيقية.</p>
+        <button class="btn-primary btn-large" id="start-ar">تشغيل الواقع المعزز</button>
+      </div>
+      <div class="hero-image">
+        <img src="https://via.placeholder.com/500x400?text=AR+Preview" alt="معاينة AR">
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <h2>اختر منتجاً لتجربته</h2>
+      <div class="product-grid">
+        <div class="product-card" data-category="furniture">
+          <img src="https://via.placeholder.com/300x200?text=أريكة" alt="أريكة">
+          <h3>أريكة عصرية</h3>
+          <p>مثالية لغرفة المعيشة</p>
+          <button class="btn-secondary try-ar" data-product="sofa">جرب بالواقع المعزز</button>
+        </div>
+        <div class="product-card" data-category="furniture">
+          <img src="https://via.placeholder.com/300x200?text=طاولة" alt="طاولة">
+          <h3>طاولة طعام</h3>
+          <p>تصميم أنيق وعملي</p>
+          <button class="btn-secondary try-ar" data-product="table">جرب بالواقع المعزز</button>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <img src="https://via.placeholder.com/300x200?text=قميص" alt="قميص">
+          <h3>قميص كلاسيكي</h3>
+          <p>مريح وأنيق</p>
+          <button class="btn-secondary try-ar" data-product="shirt">جرب بالواقع المعزز</button>
+        </div>
+        <div class="product-card" data-category="clothing">
+          <img src="https://via.placeholder.com/300x200?text=فستان" alt="فستان">
+          <h3>فستان سهرة</h3>
+          <p>لمناسباتك الخاصة</p>
+          <button class="btn-secondary try-ar" data-product="dress">جرب بالواقع المعزز</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="ar-view" id="ar-view" style="display:none;">
+      <div class="ar-container">
+        <div class="ar-header">
+          <h2>معاينة الواقع المعزز</h2>
+          <button id="close-ar" class="btn-close">✕</button>
+        </div>
+        <div class="ar-canvas" id="ar-canvas">
+          <p>وجه الكاميرا نحو المساحة التي تريد وضع المنتج فيها.</p>
+          <div class="ar-placeholder">
+            <div class="ar-product" id="ar-product">
+              <img src="https://via.placeholder.com/400x300?text=المنتج+AR" alt="المنتج في AR">
+            </div>
+          </div>
+        </div>
+        <div class="ar-controls">
+          <button class="btn-primary" id="ar-capture">التقاط صورة</button>
+          <button class="btn-secondary" id="ar-reset">إعادة تعيين</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 AR تجربة - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
